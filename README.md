@@ -49,8 +49,8 @@ I believe in quality over quantity and maintaining high standards in everything 
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: (Add your link)  
-- Instagram: (Optional)  
+- LinkedIn: 
+- Instagram: 
 
 ---
 
